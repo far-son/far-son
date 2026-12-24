@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img width="100%" alt="Farson, Senior Software Engineer" src="https://capsule-render.vercel.app/api?type=waving&color=0:01030a,50:0a2257,100:1d4ed8&height=220&section=header&text=Your%20Name&fontSize=56&fontColor=eef5ff&fontAlignY=38&desc=Senior%20Software%20Engineer&descSize=18&descAlignY=58" />
+<img width="100%" alt="Farson, Senior Software Engineer" src="https://capsule-render.vercel.app/api?type=waving&color=0:01030a,50:0a2257,100:1d4ed8&height=220&section=header&text=Far%20Son&fontSize=56&fontColor=eef5ff&fontAlignY=38&desc=Senior%20Software%20Engineer&descSize=18&descAlignY=58" />
 
 <img alt="Senior engineer, system architect, technical lead, problem solver" src="https://readme-typing-svg.demolab.com?font=Sora&weight=700&size=24&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&width=600&lines=Senior+engineer;System+architect;Technical+lead;Problem+solver" />
 
